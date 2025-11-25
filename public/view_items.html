@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Display Items</title>
+    <script src="./js/vendingmachines.js"></script>
+    <script src="./js/searchbar.js"></script>
+    <script src="./js/update_item.js"></script>
+    <script src="./js/navigation.js"></script>
+    <link rel="stylesheet" href="./css/bodystaples.css">
+    <link rel="stylesheet" href="./css/buttons.css">
+    <link rel="stylesheet" href="./css/align-boxes.css">
+    <link rel="stylesheet" href="./css/searchbar.css">
+</head>
+<body onload="loadItemData()">
+    
+    <img class="bg-image" src="./img/dark-tp-background.jpg" alt="Background" height="100%" width="100%">
+
+    
+    <div class="search-bar-container">
+        <form id="searchForm" method="GET">
+            <label for="searchQuery" style="color: white; font-size: large;">Search for Items:</label>
+            <input type="text" id="searchQuery" name="searchQuery" placeholder="Enter item name" required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    
+    <div id="dynamicItemDataList">
+       
+    </div>

@@ -1,0 +1,66 @@
+.search-bar-container {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.search-bar-container input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+
+.search-bar-container button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* Styling for the search input field */
+#searchQuery {
+    width: 60%;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    outline: none;
+}
+
+/* Glowing effect on focus */
+#searchQuery:focus {
+    border-color: gold;
+    box-shadow: 0 0 10px gold;
+    background-color: rgba(255, 255, 255, 0.4);
+    color: black;
+}
+
+/* Styling for the search button */
+.search-button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.search-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Button active effect */
+.search-button:active {
+    transform: scale(0.95);
+}

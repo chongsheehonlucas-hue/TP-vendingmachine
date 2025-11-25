@@ -1,0 +1,128 @@
+ 
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+   
+}
+
+
+
+.topbar {
+    display: flex;
+    z-index: 2;
+    height: 100px;
+    width: 100%;
+    background-color:white;
+    
+    justify-content: center;
+    
+    align-items: center;
+    padding-left: 30px;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.topbar img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain; 
+}
+
+.homepage-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 100px; /* in event of debugging rem the container top edge is pushed down due to padding*/
+}
+
+
+
+
+.leftbox{
+    display: flex;
+    flex-direction: column;
+    border: 10px white;
+    box-shadow: 10px 10px 30px lightblue;
+    height: 400px;
+    width: 280px;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.rightbox{
+    display: flex;
+    flex-direction: column;
+    border: 10px white;
+    box-shadow: 10px 10px 30px orange;
+    height: 400px;
+    width: 280px;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rightbox:hover, .leftbox:hover{
+    transform: scale(1.1); 
+    box-shadow: 15px 15px 40px lightblue;
+    cursor: pointer;
+
+}
+
+.rightbox .top-half {
+    height: 70%; 
+    background-color: orange; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.leftbox .top-half{
+    height: 70%;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-half {
+    height: 30%; 
+    background-color: white; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    
+}
+.admin-title {
+    position: absolute; /*independent of flexbox*/
+    left: 20px; 
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+}
+
+.vending-image {
+    height: 80%; 
+    width: 80%;
+    background-image: url(../img/vendingmachinesymbol.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain; 
+}
+
+
+.bottle-image{
+    height: 80%;
+    width: 80%;
+    background-image: url(../img/bottlesymbol.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}

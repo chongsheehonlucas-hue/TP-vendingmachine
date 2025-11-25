@@ -1,0 +1,46 @@
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px; 
+    margin-top: 20px;
+}
+
+
+.items-container {
+    flex: 3; 
+}
+
+.buttons-container {
+    flex: 1; 
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 10px; 
+}
+
+
+.buttons-container button {
+    width: 150px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+button.add {
+    background-color: #4CAF50; /* Green for adding */
+    color: white;
+}
+
+button.confirm {
+    background-color: #2196F3; /* Blue for confirmation */
+    color: white;
+}
+
+button.info {
+    background-color: #FFC107; /* Yellow for information */
+    color: black;
+}

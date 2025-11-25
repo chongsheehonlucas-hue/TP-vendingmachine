@@ -1,0 +1,68 @@
+/* High-bar container styling */
+.high-bar {
+    display: flex;
+    margin-top: 50px;
+    flex-direction: row;
+    justify-content: center; 
+    gap: 1000px; 
+    align-items: flex-end;
+    position: fixed;
+}
+
+/* Filter-form styling */
+.filter-form {
+    display: flex; 
+    flex-direction: row;
+    gap: 20px;
+    align-items: center; 
+}
+
+/* Individual form-item styling */
+.form-item {
+    display: flex; 
+    flex-direction: column; 
+    gap: 5px; 
+}
+
+label {
+    font-size: 16px; 
+    color: white;
+}
+
+select {
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+
+.filter-form button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.filter-form button:hover {
+    background-color: #0056b3;
+}
+
+
+.add-vending {
+    margin-left: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.add-vending:hover {
+    background-color: #218838;
+}
+

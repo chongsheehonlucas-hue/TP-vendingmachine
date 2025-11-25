@@ -1,0 +1,89 @@
+button {
+    width: 150px; /* Fixed width */
+    height: 50px; /* Fixed height */
+    background-color: lightgrey; /* Inside color */
+    border: 5px solid transparent; /* Default border */
+    border-radius: 12px; /* Smooth rounded corners */
+    text-align: center; /* Center text horizontally */
+    font-size: 16px; /* Adjust the font size */
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); 
+}
+
+
+button.add {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+button.delete {
+    background-color: #F44336;
+    color: white;
+    border: none;
+}
+
+button.confirm {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+}
+
+button.confirm:hover{
+
+    transform: scale(1.1); /* Slightly enlarges the element */
+    box-shadow: 0 0 10px 5px rgb(117, 220, 240); /* Glow effect */
+}
+
+button.delete:hover{
+
+    transform: scale(1.1); /* Slightly enlarges the element */
+    box-shadow: 0 0 10px 5px rgb(240, 117, 117); /* Glow effect */
+}
+
+button.add:hover{
+
+    transform: scale(1.1); /* Slightly enlarges the element */
+    box-shadow: 0 0 10px 5px rgb(169, 255, 112); /* Glow effect */
+}
+
+.buttons-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 20px;
+    margin-top: 100px;
+    
+}
+
+.buttons-container button {
+    width: 90%; /* Reduce button width to fit the container */
+    max-width: 500px; /* Set a maximum width */
+    padding: 10px 15px; /* Adjust padding for better proportions */
+    margin: 10px 0; /* Add space between buttons */
+    text-align: center;
+    font-size: 16px;
+}
+
+
+
+
+.image-container {
+    width: 200px; /* Set the desired width */
+    height: 200px; /* Set the desired height */
+    overflow: hidden; /* Crop overflowing parts */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-container img {
+    width: auto;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the container while keeping aspect ratio */
+}
+

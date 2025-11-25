@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <title>Update item</title>
+    <script src="./js/vendingmachines.js"></script>
+    <script src="./js/update_item.js"></script>
+    <script src="./js/navigation.js"></script>
+    <link rel="stylesheet" href="./css/align-boxes.css">
+    <link rel="stylesheet" href="./css/bodystaples.css">
+    <link rel="stylesheet" href="./css/add-item.css">
+   
+
+    <img class='bg-image' src="./img/dark-tp-background.jpg" height="100%"width='100%'>
+</head>
+<body onload="loadItemDetail()">
+   
+    
+    <div class="form-container">
+        <h2 style="color: white; font-size: 40px;">Update item information</h2>
+        <form class='form-items'id="updateItemForm" method="post" onsubmit="updateItemData();return false">
+            <label for="item_name_tb">Item Name:</label><br>
+            <input type="text" id="item_name_tb" name="item_name" maxlength="100"required><br>
+
+            <label for="item_cost_tb">Item Cost:</label><br>
+            <input type="number" id="item_cost_tb" name="item_cost" step="0.05" required><br>
+
+
+            <label for="item_image_tb">item_image:</label><br>
+            <input type="text" id="item_image_tb" name="item_image" maxlength="255" required><br>
+
+
+            <label for="availability_tb">Availability:</label><br>
+            <input type="number" id="availability_tb" name="availability" max="5"><br>
+
+            <label for="item_quantity_tb">Item_quantity:</label><br>
+            <input type="number" id="item_quantity_tb" name="item_quantity" step="1"><br>
+
+            <button class='update' type="submit">Update</button><br>
+            <button class='confirm' type="button" onclick="navigateToItems()">Back</button>
+        </form>
+    </div>
+</body>
+</html>

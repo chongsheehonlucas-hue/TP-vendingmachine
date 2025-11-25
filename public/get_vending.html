@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Display Vending Machines</title>
+    <div class="topbar">
+        <h1 class="admin-title">ADMIN</h1>
+        <img src="./img/TPMachines.png">
+        
+    </div>
+   
+    <link rel="stylesheet" href="./css/buttons.css">
+    <link rel="stylesheet" href="./css/individual-background.css">
+    <link rel="stylesheet" href="./css/highbar.css">
+    <script src="./js/vendingmachines.js"></script>
+    <script src="./js/specificItemLoad.js"></script>
+    <script src="./js/navigation.js"></script>
+    <script src="./js/filter.js"></script>
+
+</head>
+<body onload="loadMachineData()">
+    <h2>Filter by Location</h2>
+            <div class="high-bar">
+                <form class='filter-form'id="filterForm" method="post">
+                    <div class="form-item">
+                        <label for="block">Block:</label>
+                        <select id="block" name="block">
+                            <option value="all">All</option>
+                            <option value="1">Block 1</option>
+                            <option value="2">Block 2</option>
+                            <option value="3">Block 3</option>
+                            <option value="4">Block 4</option>
+                            <option value="5">Block 5</option>
+                            <option value="6">Block 6</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-item">
+                        <label for="floor">Floor:</label>
+                        <select id="floor" name="floor">
+                            <option value="all">All</option>
+                            <option value="1">Floor 1</option>
+                            <option value="2">Floor 2</option>
+                            <option value="3">Floor 3</option>
+                            <option value="4">Floor 4</option>
+                        </select>
+                    </div>
+
+                    <div class="form-item">
+                        <label for="school">School:</label>
+                        <select id="school" name="school">
+                            <option value="all">All</option>
+                            <option value="IIT">IIT</option>
+                            <option value="HSS">HSS</option>
+                            <option value="BUS">BUS</option>
+                            <option value="DES">DES</option>
+                            <option value="ENG">ENG</option>
+                            <option value="ASC">ASC</option>
+                        </select>
+                    </div>
+               
+                    <button type="submit">Apply</button>
+                </form>
+                <button class='add-vending' type="button" onclick="goToAddMachine()" >Add Machine</button>
+            </div>
+    <img class='bg-image' src="./img/dark-tp-background.jpg" height="100%"width='100%'>
+    
+    <div id="dynamicMachineDataList"> 
+        
+        <table>
+            <tr>
+                <td> 
+                    <h4>Vending Machine 1</h4> 
+                    <img src="./img/vendingmachinesymbol.png" alt="Vending 1 image" width="150" height="100"> 
+        
+                </td>
+                <td> 
+                    <h4>Vending Machine 2</h4>
+                    <img src="./img/vendingmachinesymbol.png" alt="Vending 2 image" width="150" height="100"> 
+        
+                </td>
+                <td> 
+                    <h4>Vending Machine 3</h4> 
+                    <img src="./img/vendingmachinesymbol.png" alt="Vending 3 image" width="150" height="100"> 
+       
+                </td>
+            </tr>
+        </table>
+    </div>
+       
+        
+</body>
+</html>

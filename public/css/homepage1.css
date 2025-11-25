@@ -1,0 +1,70 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+}
+
+
+
+.topbar {
+    top: 0;
+    left: 0;
+    height: 100px;
+    width: 100%;
+    background-color:white;
+    display: flex;
+    
+    flex-direction: column; 
+    align-items: center;
+    padding-left: 30px;
+    overflow: hidden;
+}
+
+.topbar img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain; 
+}
+
+.homepage-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 100px; /* in event of debugging rem the container top edge is pushed down due to padding*/
+}
+
+
+.leftbox img, .middlebox img, .rightbox img {
+    max-width: 100%; 
+    max-height: 100%; 
+    object-fit: contain;
+    border-radius: 8px; 
+    margin: auto; 
+    display: block; 
+}
+.leftbox p {
+    margin-top: 10px; 
+    font-weight: bold;
+    text-align: center;
+}
+.leftbox, .middlebox,.rightbox{
+    display: flex;
+    flex-direction: column;
+    border: 10px white;
+    box-shadow: 10px 10px 30px lightblue;
+    height: 400px;
+    width: 280px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.leftbox:hover, .middlebox:hover,.rightbox:hover{
+    transform: scale(1.1); 
+    box-shadow: 15px 15px 40px lightblue;
+    cursor: pointer;
+
+}

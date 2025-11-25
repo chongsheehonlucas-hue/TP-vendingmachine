@@ -1,0 +1,110 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-image: url(../img/dark-tp-background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+.topbar {
+    top: 0;
+    left: 0;
+    height: 100px;
+    width: 100%;
+    background-color: lightskyblue;
+    display: flex;
+    
+    flex-direction: column; 
+    align-items: center;
+    padding-left: 30px;
+}
+
+.login-container{
+    display: flex;
+    height: calc(100vh - 100px); /* makes the flexbox coverthe entier page*/
+    
+    justify-content: center;
+    align-items: flex-start; /*aligns items to the start of the webpage*/
+    gap: 50px;
+    padding-top: 200px;
+    
+}
+
+.login-box {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 4px 10px 9px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 500px;
+
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.login:hover{
+    cursor:pointer;
+    transform: scale(1.1);
+    transition: transform 0.3s ease
+}
+
+h3{
+    color: white;
+}
+.login{
+    text-align: center;
+    display: inline-block;
+    margin: 0;
+    padding: 15px; 
+    border-radius: 8px;
+    border-color: transparent; 
+    margin-top:20px;
+    width: 360px;
+    height:50px;
+    font-weight: 700;
+    font-size: large;
+    background-color: lightblue;
+
+}
+.vendor {
+    font-size: 20px; 
+    color: blue; 
+    font-weight: bold; 
+}
+
+.slogan-section{
+    
+    text-align: center;
+}
+
+.createaccount{
+    padding: 15px; 
+    border-radius: 8px;
+    border-color: transparent; 
+    margin-top:20px;
+    width: 360px;
+    height:50px;
+    font-weight: 700;
+    font-size: large;
+    background-color: rgb(50, 187, 50);
+    color: white;
+    
+}
+
+.createaccount:hover{
+    
+    background-color: greenyellow;
+    color: white;
+    cursor: pointer;
+    
+    transform: scale(1.1);
+    transition: transform 0.3s ease
+    }

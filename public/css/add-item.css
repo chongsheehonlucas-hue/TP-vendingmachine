@@ -1,0 +1,98 @@
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+
+.form-items {
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    border-radius: 15px;
+    padding: 20px 40px;
+    padding-right: 60px;
+    width: 300px; /* Form width */
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3); /* Subtle shadow for 3D effect */
+    text-align: center;
+}
+
+/* Style the labels */
+label {
+    display: block; /* Ensure labels are on a new line */
+    font-size: 18px; /* Bigger font size */
+    color: white; /* White font color */
+    margin-bottom: 10px; /* Space between label and input */
+    text-align: left; /* Align labels to the left within the form */
+}
+
+/* Style the input boxes */
+input[type="text"],
+input[type="number"] {
+    width: 100%; 
+    padding: 10px;
+    margin-bottom: 15px; 
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.2); /* Light transparent background */
+    color: white;
+    font-size: 16px;
+}
+
+/* Add placeholder styling */
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7); /* Subtle white placeholder */
+}
+
+/* Button styling */
+button {
+    background-color: #4CAF50; /* Green background */
+    color: white; /* White text */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #45a049; /* Darker green */
+    transform: scale(1.05); /* Slightly enlarge */
+    box-shadow: 10px 4px 10px rgba(148, 201, 95, 0.2);
+}
+
+
+button.confirm {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+}
+
+button.confirm:hover{
+
+    transform: scale(1.1); /* Slightly enlarges the element */
+    box-shadow: 0 0 10px 5px rgb(117, 220, 240); /* Glow effect */
+}
+
+button.update{
+    background-color: #ff81f7;
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+}
+
+button.update:hover{
+
+    transform: scale(1.1); /* Slightly enlarges the element */
+    box-shadow: 0 0 10px 5px rgb(186, 135, 211); /* Glow effect */
+}
+
+button.update, button.confirm{
+    padding-left: 50px;
+    padding-right: 50px;
+}

@@ -1,0 +1,142 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4b79a1, #283e51);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Form Container */
+.form-container {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    backdrop-filter: blur(10px);
+}
+
+/* Form Title */
+.form-container h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #f3f3f3;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #e3e3e3;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    box-shadow: 0 0 10px #00bcd4;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column; /* Ensures options stack vertically */
+    gap: 0.5rem;
+}
+
+fieldset legend {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #f3f3f3;
+}
+
+fieldset label {
+    display: inline-flex; /* Use inline-flex to keep input and label aligned horizontally */
+    align-items: center; /* Align the checkbox/radio button and text vertically */
+    gap: 0.5rem; /* Add spacing between the checkbox/radio button and the label */
+    font-size: 1rem;
+    color: #e3e3e3;
+    margin-bottom: 0.5rem;
+}
+
+fieldset label input[type="radio"],
+fieldset label input[type="checkbox"] {
+    margin: 0;
+    width: auto; /* Keeps the default size of the input */
+    height: auto;
+}
+
+
+/* Submit Button */
+.submit-button {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #00bcd4;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-button:hover {
+    background-color: #0097a7;
+    transform: scale(1.05);
+}
+
+.submit-button:active {
+    transform: scale(1);
+}
+
+button.confirm {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+    width: 150px; 
+    height: 50px; 
+    border-radius: 8px;
+}
+
+button.confirm:hover{
+
+    transform: scale(1.1); /* Slightly enlarges the element */
+    box-shadow: 0 0 10px 5px rgb(117, 220, 240); /* Glow effect */
+}
+
+.button-container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+}
